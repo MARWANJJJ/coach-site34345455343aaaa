@@ -1,0 +1,15 @@
+# تجاهل ملفات التطوير
+node_modules/
+.env.local
+.env.*.local
+.git
+.gitignore
+*.log
+.DS_Store
+.vscode
+.idea
+
+# الاحتفاظ بـ (عدم تجاهل):
+# - جميع الصور
+# - ملفات HTML و CSS و JS
+# - package.json و package-lock.json
